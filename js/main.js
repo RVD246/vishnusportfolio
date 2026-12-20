@@ -957,6 +957,7 @@ function buildContactPage() {
         <div class="contact-form-field">
           <label class="contact-form-label">Subject</label>
           <select class="contact-form-input contact-form-select" name="subject">
+            <option value="Services">Services</option>
             <option value="Hiring">Hiring</option>
             <option value="Collaboration">Collaboration</option>
             <option value="General">General</option>

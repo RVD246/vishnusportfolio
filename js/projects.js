@@ -3,16 +3,16 @@ const PROJECTS = [
     id: "boxtothebeat",
     title: "Box To The Beat",
     engine: "Unreal Engine 5",
-    role: "Lead Developer",
+    role: "Lead Programmer",
     type: "Shipped",
     genre: "VR · Rhythm",
-    platforms: ["PS5 VR2", "PC VR", "Meta Quest", "Meta Rift", "HTC Vive", "PICO VR"],
+    platforms: ["PS VR2", "PC VR", "Meta Quest", "Meta Rift", "HTC Vive", "PICO VR"],
     featured: true,
     featuredOrder: 1,
     tier: "full",
     awards: [
       "[trophy]Best VR Game · Silver — NYX Awards 2023",
-      "[trophy]First PSVR2 game shipped from the Middle East"
+      "[trophy]First PS VR2 game shipped from the Middle East"
     ],
     links: [
       { label: "PlayStation", icon: "ti-device-gamepad-2", url: "https://store.playstation.com/en-ae/concept/10007964" },
@@ -22,14 +22,14 @@ const PROJECTS = [
     projectStats: [
       { value: "6",  suffix: "", label: "platforms" },
       { value: "3",  suffix: "", label: "stores" },
-      { value: "1",  suffix: "st", label: "PSVR2 · Middle East" }
+      { value: "1",  suffix: "st", label: "PS VR2 · Middle East" }
     ],
     description: {
       about: "Box To The Beat VR is a fast-paced rhythm boxing game built around indie artists across all genres. Players throw punches in sync with the music across fully immersive VR environments, with reactive visuals, leaderboards, world bosses, custom song support, and a progression system tied to a pet dragon. The game was self-published by Khosouf Studio and positions itself as a platform for independent musicians to reach players through interactive experiences.",
-      contributions: "Effectively the sole programmer on the project alongside the studio director, responsible for the entire codebase from the ground up. This included all gameplay systems, UI, input handling, VFX pooling, and platform-specific integrations across six VR platforms: PS5 VR2, PC VR, Meta Quest, Meta Rift, HTC Vive, and PICO VR.\n\nShipping across six platforms simultaneously meant maintaining a platform-agnostic architecture as the baseline, then layering targeted patches and modifications where each platform diverged. No single platform was a blocker, as documentation, community forums, and systematic experimentation resolved every issue, but the cumulative scope of keeping six distinct input systems, certification requirements, and hardware constraints aligned in one codebase was the central engineering challenge of the project.\n\nPSVR2 required the deepest platform-specific work. This involved writing PlayStation engine-level code directly, implementing PSVR2-specific input handling and haptics, working within console save system size constraints, and conducting heavy performance optimisation across the board to satisfy Sony's thorough certification and certops process.\n\nBeyond platform work, Beat Saber custom map compatibility was implemented, allowing players to import and play community-created content, a significant feature that extended the game's content ecosystem well beyond its shipped song library.",
-      notable: "[trophy]First PSVR2 title shipped from the Middle East · [trophy]Silver, Best VR Game, NYX Game Awards 2023, an international game awards program · [star]Shipped and live on PlayStation Store, Steam, Meta Store, and PICO VR globally and in China",
+      contributions: "Lead programmer on the project alongside the studio director, leading development across the codebase from the ground up. This included gameplay systems, UI, input handling, VFX pooling, and platform-specific integrations across six VR platforms: PS VR2, PC VR, Meta Quest, Meta Rift, HTC Vive, and PICO VR.\n\nShipping across six platforms simultaneously meant maintaining a platform-agnostic architecture as the baseline, then layering targeted patches and modifications where each platform diverged. No single platform was a blocker, as documentation, community forums, and systematic experimentation resolved every issue, but the cumulative scope of keeping six distinct input systems, certification requirements, and hardware constraints aligned in one codebase was the central engineering challenge of the project.\n\nPS VR2 required the deepest platform-specific work. This involved writing PlayStation engine-level code directly, implementing PS VR2-specific input handling and haptics, working within console save system size constraints, and conducting heavy performance optimisation across the board to satisfy Sony's thorough certification and certops process.\n\nBeyond platform work, Beat Saber custom map compatibility was implemented, allowing players to import and play community-created content, a significant feature that extended the game's content ecosystem well beyond its shipped song library.",
+      notable: "[trophy]First PS VR2 title shipped from the Middle East · [trophy]Silver, Best VR Game, NYX Game Awards 2023, an international game awards program · [star]Shipped and live on PlayStation Store, Steam, Meta Store, and PICO VR globally and in China",
       problem: "Shipping a single codebase across six VR platforms simultaneously — each with different input systems, SDKs, certification requirements, and hardware constraints — while keeping the game performant and functionally identical across all of them.",
-      solution: "Maintained a platform-agnostic core architecture and isolated platform-specific behaviour behind targeted patches. For PSVR2, the most demanding platform, this meant writing PlayStation engine-level code directly, navigating Sony's certops process, and solving console-specific constraints like save system size limits and input mapping — none of which had prior art to reference."
+      solution: "Maintained a platform-agnostic core architecture and isolated platform-specific behaviour behind targeted patches. For PS VR2, the most demanding platform, this meant writing PlayStation engine-level code directly, navigating Sony's certops process, and solving console-specific constraints like save system size limits and input mapping — none of which had prior art to reference."
     },
     youtube: ["4OaNlcSKZKY"]
   },
@@ -415,24 +415,26 @@ const FEATURED_COUNT = 5;
 
 const SITE = {
   name:     "Vishnu Raveendran",
-  role:     "Game Developer",
-  location: "Abu Dhabi, UAE",
+  role:     "Gameplay Programmer",
+  location: "Munich, Germany",
   email:    "vishnuraveendran246@gmail.com",
   linkedin: "https://www.linkedin.com/in/vishnu-raveendran/",
   formspree: "https://formspree.io/f/xjgzgnwz",
-  bio: `നമസ്കാരം, नमस्ते, أهلاً, سلام!\n\nBased in Abu Dhabi, UAE, I have been a game developer for the past half decade. I helped ship the first PSVR2 game from the Middle East — Box To The Beat — alongside a range of VR, PC, and location-based titles.\n\nI have worked on commercial releases, client experiences for the likes of Discovery Channel, architectural VR for major KSA developments, and cultural showcases presented to Abu Dhabi's leadership.\n\nProgramming has been a passion of mine since high school. I work primarily in Unreal Engine 5, with a background in Unity, and I am proficient in C++, C#, and more.\n\nFeel free to browse the work, and get in touch if you'd like to talk.`,
+  bio: `I'm a gameplay programmer based in Munich, Germany, with over six years of game development experience across VR, PC, and console. My focus is Unreal Engine and C++.
+
+At Khosouf Studio, I was the lead programmer on Box To The Beat VR, the first PS VR2 game from the Middle East. I helped ship it across six platforms, handling PlayStation certification, PS VR2 haptics, and custom map support. I also built a motion simulator integration for Discovery Channel's Ocean Explorer VR.`,
   stats: [
-    { label: "Years",            value: "5+",  bar: 72 },
+    { label: "Years",            value: "6+",  bar: 82 },
     { label: "Projects",         value: "18",  bar: 90 },
     { label: "Platforms",        value: "6",   bar: 60 },
     { label: "Shipped titles",   value: "3",   bar: 50 },
     { label: "Game jams",        value: "4",   bar: 40 },
     { label: "Awards",           value: "5",   bar: 55 },
     { label: "Countries shown",  value: "3",   bar: 30 },
-    { label: "First",            value: "PSVR2 · Middle East", bar: 0 }
+    { label: "First",            value: "PS VR2 · Middle East", bar: 0 }
   ],
   status: [
-    { text: "currently building", highlight: "The Panic Pit and Glitchcore" },
+  
     { text: "open to",            highlight: "new opportunities" }
   ]
 };
